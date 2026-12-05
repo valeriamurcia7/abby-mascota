@@ -12,7 +12,7 @@ Aplicación web para acompañarte mientras trabajas o estudias. Incluye temporiz
 
 ## Añadir los 15 stickers originales
 
-Coloca los 15 recortes PNG transparentes dentro de `assets/stickers/` con estos nombres exactos:
+Coloca los 15 recortes PNG transparentes dentro de `stickers/` con estos nombres exactos:
 
 1. `01-normal-abierta.png`
 2. `02-arrastrada-inclinada.png`
